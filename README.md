@@ -40,13 +40,4 @@ Logs: `Phase2_RTL/spi_tb/results/` and `Phase2_RTL/asic/reports/xcelium_seed_1/`
 
 The ASIC flow run scripts contain information on the PDK and are subject to a Non-Disclosure Agreement (NDA). Thus, they are not added.
 
-| Steps | Stage commands | Tool |
-| --- | --- | --- |
-| 1-4 | `spec`, `rtl`, `sim`, `lint` | Specification/source inventory, Xcelium, JasperGold |
-| 5-7 | `syn`, `lec`, `pregls` | Genus, Conformal, Xcelium |
-| 8-12 | `floor`, `power`, `place`, `cts`, `route` | Innovus |
-| 13-15 | `pex`, `sta`, `postgls` | Quantus through Innovus, Tempus, Xcelium |
-| 16-17 | `drc`, `arc`, `lvs` | PDK-qualified Pegasus/PVS commands |
-| 18-19 | `eco`, `final_lec` | Innovus, Conformal |
-
 Command references: [Genus/Conformal handoff](https://community.cadence.com/cadence_technology_forums/f/logic-design/59112/conformal-cec-checking), [Quantus extraction setup](https://community.cadence.com/cadence_technology_forums/f/digital-implementation/33561/qrc-extraction-issue), [SDF corner export](https://community.cadence.com/cadence_technology_forums/f/digital-implementation/17972/write_sdf-in-mmmc-flow).
