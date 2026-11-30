@@ -38,13 +38,7 @@ Logs: `Phase2_RTL/spi_tb/results/` and `Phase2_RTL/asic/reports/xcelium_seed_1/`
 
 ## ASIC flow run
 
-```bash
-bash run.sh asic list
-bash run.sh asic check
-export ASIC_CONFIG=/absolute/path/site.tcl
-bash run.sh asic check syn
-bash run.sh asic syn
-```
+The ASIC flow run scripts contain information on the PDK and are subject to a Non-Disclosure Agreement (NDA). Thus, they are not added.
 
 | Steps | Stage commands | Tool |
 | --- | --- | --- |
